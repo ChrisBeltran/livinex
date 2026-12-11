@@ -8,7 +8,9 @@ const productos = [
     beneficio: "Energía y bienestar diario",
     stevia: false,
     precio: 65000,
-    imagen: "img/nutrideli-coffee.jpg",
+    imagenes: [
+      "img/nutrideli-coffee.jpg"
+    ],
     descripcionCorta: "Colágeno hidrolizado con café y crema.",
     descripcionCompleta: "Fórmula de colágeno hidrolizado con delicioso sabor a café y crema, ideal para incorporar en tu rutina de la mañana mientras apoyas el cuidado de piel y articulaciones.",
     ingredientes: ["Colágeno hidrolizado", "Café soluble", "Crema no láctea"]
@@ -22,7 +24,9 @@ const productos = [
     beneficio: "Articulaciones y huesos",
     stevia: false,
     precio: 68000,
-    imagen: "img/sharky.jpg",
+    imagenes: [
+      "img/sharky.jpg"
+    ],
     descripcionCorta: "Colágeno hidrolizado marino con cartílago de tiburón y calcio.",
     descripcionCompleta: "Combinación de colágeno hidrolizado marino enriquecido con cartílago de tiburón y calcio, diseñado para el soporte nutricional de huesos y articulaciones.",
     ingredientes: ["Colágeno hidrolizado marino", "Cartílago de tiburón", "Calcio"]
@@ -36,7 +40,9 @@ const productos = [
     beneficio: "Piel y antioxidantes",
     stevia: true,
     precio: 67000,
-    imagen: "img/nutrideli-resveratrol.jpg",
+    imagenes: [
+      "img/nutrideli-resveratrol.jpg"
+    ],
     descripcionCorta: "Sabor uva, con magnesio y multivitaminas (endulzado con stevia).",
     descripcionCompleta: "Colágeno hidrolizado sabor uva enriquecido con resveratrol, magnesio y complejo multivitamínico. Endulzado con stevia para disfrutar sin azúcar añadida.",
     ingredientes: ["Colágeno hidrolizado", "Resveratrol", "Magnesio", "Multivitaminas", "Stevia"]
@@ -50,7 +56,9 @@ const productos = [
     beneficio: "Piel, cabello y uñas",
     stevia: true,
     precio: 69000,
-    imagen: "img/nutrideli-marino.jpg",
+    imagenes: [
+      "img/nutrideli-marino.jpg"
+    ],
     descripcionCorta: "Sabor vainilla, con biotina, calcio, magnesio, zinc y vitaminas C, D, E (stevia).",
     descripcionCompleta: "Colágeno hidrolizado marino sabor vainilla con biotina, minerales esenciales (calcio, magnesio, zinc) y vitaminas C, D y E. Endulzado con stevia.",
     ingredientes: ["Colágeno hidrolizado marino", "Biotina", "Calcio", "Magnesio", "Zinc", "Vitaminas C, D, E", "Stevia"]
@@ -64,7 +72,9 @@ const productos = [
     beneficio: "Nutrición y vitalidad",
     stevia: false,
     precio: 62000,
-    imagen: "img/nutrideli-estandar.jpg",
+    imagenes: [
+      "img/nutrideli-estandar.jpg"
+    ],
     descripcionCorta: "Con vitamina C, vitamina D, ácido fólico y biotina.",
     descripcionCompleta: "Fórmula clásica de colágeno hidrolizado potenciada con vitamina C para favorecer la síntesis natural de colágeno, además de vitamina D, ácido fólico y biotina.",
     ingredientes: ["Colágeno hidrolizado", "Vitamina C", "Vitamina D", "Ácido fólico", "Biotina"]
@@ -78,7 +88,9 @@ const productos = [
     beneficio: "Proteína y nutrición diaria",
     stevia: false,
     precio: 64000,
-    imagen: "img/nutrideli-mix.jpg",
+    imagenes: [
+      "img/nutrideli-mix.jpg"
+    ],
     descripcionCorta: "Sabor vainilla, con proteína de soya, vitaminas y biotina.",
     descripcionCompleta: "Mezcla nutricional sabor vainilla que combina colágeno hidrolizado con proteína de soya, vitaminas y biotina para complementar tu alimentación diaria.",
     ingredientes: ["Colágeno hidrolizado", "Proteína de soya", "Vitaminas", "Biotina"]
@@ -92,7 +104,9 @@ const productos = [
     beneficio: "Tendones y articulaciones",
     stevia: false,
     precio: 75000,
-    imagen: "img/sportive.jpg",
+    imagenes: [
+      "img/sportive.jpg"
+    ],
     descripcionCorta: "Enfocado en tendones y articulaciones.",
     descripcionCompleta: "Fórmula especializada con péptidos bioactivos de colágeno TENDOFORTE®, desarrollada para personas activas y deportistas que buscan cuidar tendones, ligamentos y articulaciones.",
     ingredientes: ["Péptidos de colágeno TENDOFORTE®"]
@@ -106,7 +120,10 @@ const productos = [
     beneficio: "Piel, cabello y uñas",
     stevia: true,
     precio: 78000,
-    imagen: "img/nutrigen-verisol.jpg",
+    imagenes: [
+      "img/NUTRIDELI-COLAGENO-1.webp",
+      "img/hidrolizado.webp"
+    ],
     descripcionCorta: "Sabor uva, con resveratrol para piel, cabello y uñas.",
     descripcionCompleta: "Suplemento especializado con péptidos bioactivos VERISOL® y resveratrol en un refrescante sabor uva, enfocado en la elasticidad de la piel y el fortalecimiento de cabello y uñas.",
     ingredientes: ["Péptidos de colágeno VERISOL®", "Resveratrol"]

@@ -49,7 +49,7 @@ function renderizarProductos(filtro = "todos") {
               ${badgeStevia}
             </div>
             <a href="producto.html?id=${prod.id}" class="product-image-link">
-              <img src="${prod.imagen}" alt="${prod.nombre}" onerror="this.src='https://placehold.co/220x220/e8f3ec/1e5631?text=Naturlab'" />
+              <img src="${prod.imagenes[0]}" alt="${prod.nombre}" onerror="this.src='https://placehold.co/220x220/e8f3ec/1e5631?text=Naturlab'" />
             </a>
             <a href="producto.html?id=${prod.id}">
               <h3 class="product-title">${prod.nombre}</h3>
